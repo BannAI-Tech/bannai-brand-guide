@@ -69,11 +69,70 @@ const AR = {
   "dl.bold": "WOFF2 · عريض",
   "dl.tokens": "متغيرات CSS",
   "dl.copy": "انسخ إلى الحافظة",
+  "dl.posters": "ملصقات التطبيقات",
+  "dl.posters.sub": "شاهد نظام الملصقات ←",
   footer: "بنّاي من Phoenix Techs · دليل الهوية",
+  "nav.posters": "الملصقات",
+  "nav.brand": "الهوية",
+  // Posters page
+  "p.nav.anatomy": "المكوّنات",
+  "p.nav.directions": "الاتجاهات",
+  "p.nav.formats": "المقاسات",
+  "p.nav.rules": "القواعد",
+  "p.nav.gallery": "المعرض",
+  "p.hero.eyebrow": "ملصقات التطبيقات",
+  "p.hero.title": 'نظام واحد، <span class="accent">لكل تطبيق.</span>',
+  "p.hero.lede":
+    "كل تطبيق في بنّاي يحصل على نفس نظام الملصقات: تصميم واحد، وثلاثة اتجاهات إبداعية، ومقاسان، بالعربية والإنجليزية. وما يميّز كل مجموعة هو شاشات التطبيق نفسه، مرسومة كبطاقات.",
+  "p.hero.back": "→ العودة إلى دليل الهوية",
+  "p.anatomy.title": "مكوّنات الملصق",
+  "p.anatomy.desc": "خمسة أجزاء، بنفس الترتيب دائماً من الأعلى إلى الأسفل. وبلا زر دعوة لاتخاذ إجراء، أبداً.",
+  "p.part.1": "<strong>شارة التطبيق</strong><p>شعار التطبيق واسمه داخل كبسولة، توضّح لمن هذا الملصق.</p>",
+  "p.part.2": "<strong>الجملة الافتتاحية</strong><p>سطران بخط عريض يسمّيان مشكلة التاجر. والعبارة المميّزة بالكهرماني أو النحاسي مأخوذة حرفياً من العنوان.</p>",
+  "p.part.3": "<strong>السطر التعريفي</strong><p>سطر قصير واحد: ماذا يقدّم التطبيق لصاحب المتجر.</p>",
+  "p.part.4": "<strong>البطاقات المرسومة</strong><p>شاشات التطبيق الحقيقية مرسومة كبطاقات بيضاء: نفس الترتيب والعناوين والحالات، ببيانات متجر تجريبي. ولا لقطات شاشة أبداً.</p>",
+  "p.part.5": "<strong>النطاق</strong><p><b>bannai.tech</b> بهدوء في الأسفل. ويضيف مقاس الستوري شارات المزايا فوقه مباشرة.</p>",
+  "p.dir.title": "ثلاثة اتجاهات",
+  "p.dir.desc": "كل مجموعة تُصمَّم بالاتجاهات الثلاثة. لكل اتجاه زاوية كتابة ومظهر خاص به، ويبقى التصميم والبطاقات المرسومة كما هي.",
+  "p.dir.main": "النتيجة",
+  "p.dir.main.look": "المظهر: الأخضر",
+  "p.dir.main.desc": "النص كما هو في صفحة التطبيق: ماذا يكسب صاحب المتجر. تدرّج أخضر، وعنوان كريمي، وتمييز كهرماني.",
+  "p.dir.problem": "المشكلة أولاً",
+  "p.dir.problem.look": "المظهر: الكريمي",
+  "p.dir.problem.desc": "يبدأ بالمشكلة التي يعيشها التاجر اليوم، بكلماته هو، ثم يجيب عنها بالتطبيق. خلفية كريمية بلمسات رملية ونحاسية، وعنوان أخضر داكن، وتمييز نحاسي.",
+  "p.dir.bold": "جريء ومختصر",
+  "p.dir.bold.look": "المظهر: الليلي",
+  "p.dir.bold.desc": "أقل كلمات بأقوى أثر، وأفعال قوية، كأنه لوحة إعلانية. أغمق درجات الأخضر بتوهّج نحاسي وأخضر، والنص في جهة بداية القراءة.",
+  "p.fmt.title": "المقاسات",
+  "p.fmt.desc": "مقاسان من نفس التصميم، وكلاهما يُصدَّر بصيغة PNG بالحجم الكامل.",
+  "p.fmt.feed": "منشور · 4:5",
+  "p.fmt.feed.use": "منشورات إنستغرام وX ولينكدإن",
+  "p.fmt.story": "ستوري · 9:16",
+  "p.fmt.story.use": "الستوري وأغلفة الريلز والحالات",
+  "p.rules.title": "القواعد",
+  "p.rules.desc": "ما يلتزم به كل ملصق، وما لا يظهر في أي ملصق أبداً.",
+  "p.rules.do": "افعل",
+  "p.rules.dont": "لا تفعل",
+  "p.do.1": "اكتب الجملة الافتتاحية بخط عريض على سطرين، مع عبارة مميّزة واحدة بالكهرماني أو النحاسي.",
+  "p.do.2": "أعِد رسم شاشة التطبيق الحقيقية كبطاقات بيضاء: بترتيبها ونصوصها وحقولها وحالاتها.",
+  "p.do.3": "املأ البطاقات ببيانات متجر تجريبي.",
+  "p.do.4": "اجعل رسومات المنتجات غنية وملوّنة، ونوّع الألوان داخل البطاقة الواحدة.",
+  "p.do.5": "اختصر أي نص يتجاوز حدود البطاقة.",
+  "p.do.6": "اكتب بالعربية أولاً، بلغة التاجر السعودي الطبيعية، لا بترجمة.",
+  "p.dont.1": "لا تستخدم لقطات شاشة من التطبيق.",
+  "p.dont.2": "لا تضف زر دعوة لاتخاذ إجراء بأي شكل.",
+  "p.dont.3": "لا تعرض بيانات تجار حقيقية: أسماء متاجر أو عملاء أو طلبات أو بريد أو شعارات.",
+  "p.dont.4": "لا تستخدم صور أشخاص حقيقيين أو صور منتجات.",
+  "p.dont.5": "لا ترسم عناصر أو تنبيهات غير موجودة في الشاشة الحقيقية.",
+  "p.dont.6": "لا تذكر أرقاماً لا يذكرها نص التطبيق.",
+  "p.gal.title": "المعرض",
+  "p.gal.desc": "مجموعات ملصقات حقيقية صُمّمت لتطبيقات بنّاي. اضغط على أي ملصق لعرضه بالحجم الكامل.",
+  "p.gal.download": "تنزيل",
   copied: "تم نسخ",
   fail: "غير كافٍ",
   large: "AA للنص الكبير",
 };
+const AR_TITLE = document.documentElement.dataset.titleAr || AR["doc.title"];
 const EN = { "doc.title": document.title, copied: "Copied", fail: "Fail", large: "AA Large" };
 
 const i18nEls = [...document.querySelectorAll("[data-i18n]")];
@@ -184,6 +243,7 @@ function renderSwatches() {
 // ---------- contrast pairs ----------
 const pairsEl = document.getElementById("pairs");
 function renderPairs() {
+  if (!pairsEl) return;
   pairsEl.replaceChildren();
   PAIRS.forEach(([label, fg, bg]) => {
     const ratio = contrast(fg, bg);
@@ -206,7 +266,7 @@ function setLang(next) {
   const ar = lang === "ar";
   document.documentElement.lang = lang;
   document.documentElement.dir = ar ? "rtl" : "ltr";
-  document.title = t("doc.title");
+  document.title = ar ? AR_TITLE : EN["doc.title"];
   i18nEls.forEach((el) => {
     el.innerHTML = ar ? AR[el.dataset.i18n] ?? el.dataset.en : el.dataset.en;
   });
@@ -215,13 +275,16 @@ function setLang(next) {
   toggle.setAttribute("aria-label", ar ? "Switch to English" : "التبديل إلى العربية");
   renderSwatches();
   renderPairs();
+  window.brandLang = lang;
+  document.dispatchEvent(new CustomEvent("langchange", { detail: lang }));
   try {
     localStorage.setItem("bannai-brand-lang", lang);
   } catch {}
 }
 toggle.addEventListener("click", () => setLang(lang === "ar" ? "en" : "ar"));
 
-// ---------- type tester ----------
+// ---------- type tester (brand page only) ----------
+if (document.getElementById("tester")) {
 const tester = document.getElementById("tester");
 const size = document.getElementById("t-size");
 const sizeOut = document.getElementById("t-size-out");
@@ -256,6 +319,7 @@ document.querySelectorAll(".seg button").forEach((b) =>
     tester.style.fontWeight = weight.value;
   })
 );
+}
 
 // ---------- CSS tokens ----------
 const tokenCss = `:root {
@@ -266,12 +330,14 @@ ${[...COLORS.core, ...COLORS.text].map((c) => `  ${c.token}: ${c.hex};`).join("\
   --radius: 0.625rem; /* buttons: calc(var(--radius) * 1.4) */
 }`;
 const tokensEl = document.getElementById("tokens");
-tokensEl.textContent = tokenCss;
-tokensEl.dir = "ltr";
-document.getElementById("copy-tokens").addEventListener("click", () => copy(tokenCss, "CSS"));
+if (tokensEl) {
+  tokensEl.textContent = tokenCss;
+  tokensEl.dir = "ltr";
+  document.getElementById("copy-tokens").addEventListener("click", () => copy(tokenCss, "CSS"));
+}
 
 // ---------- active nav link ----------
-const links = [...document.querySelectorAll(".topnav a")];
+const links = [...document.querySelectorAll('.topnav a[href^="#"]')];
 const observer = new IntersectionObserver(
   (entries) => {
     entries.forEach((e) => {
