@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 128 128" role="img" aria-label="BannAI favicon">
+    <rect width="128" height="128" rx="28" fill="#6F8C5E"/>
+    <path d="M28 87 V61 H45 V42 H64 V28 H85 V42 H103 V87" fill="none" stroke="#F7F2E8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M66 63 L77 81 H55 Z" fill="#F7F2E8"/>
+    <path d="M95 8 C99 18 102 21 112 24 C102 27 99 30 95 40 C92 30 89 27 79 24 C89 21 92 18 95 8Z" fill="#B8904E"/>
+    </svg>
