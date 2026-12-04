@@ -69,6 +69,8 @@ const AR = {
   "dl.bold": "WOFF2 · عريض",
   "dl.tokens": "متغيرات CSS",
   "dl.copy": "انسخ إلى الحافظة",
+  "dl.deck": "عرض الهوية",
+  "dl.deck.sub": "Google Slides ↗",
   "dl.posters": "ملصقات التطبيقات",
   "dl.posters.sub": "شاهد نظام الملصقات ←",
   footer: "بنّاي من Phoenix Techs · دليل الهوية",
